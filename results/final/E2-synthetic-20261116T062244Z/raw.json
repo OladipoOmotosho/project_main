@@ -1,0 +1,300 @@
+[
+  {
+    "case": "control_honest_flat",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "reason": "accepted"
+  },
+  {
+    "case": "control_honest_tou",
+    "venue": "D0",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "reason": "accepted"
+  },
+  {
+    "case": "a_value_minus_1",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_opening"
+  },
+  {
+    "case": "a_value_plus_1",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_opening"
+  },
+  {
+    "case": "a_wrong_blinding",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_opening"
+  },
+  {
+    "case": "a_bill_minus_1",
+    "venue": "D0",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_opening"
+  },
+  {
+    "case": "a_flat_R_for_tou",
+    "venue": "D0",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_opening"
+  },
+  {
+    "case": "b_household_lower_M",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "reason": "accepted"
+  },
+  {
+    "case": "b_utility_higher_B",
+    "venue": "D0",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "reason": "accepted"
+  },
+  {
+    "case": "c_other_signer",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_signer"
+  },
+  {
+    "case": "c_replay_other_period",
+    "venue": "D0",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "reason": "invalid_signer"
+  },
+  {
+    "case": "control_honest_flat",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0x386374354f56acb923de5f047dd590e85a746a940b546949c6281c0c0c481cba",
+    "gas": 68611,
+    "revert": null
+  },
+  {
+    "case": "control_honest_tou",
+    "venue": "D2",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0xd1800396be663c63b4c537d73dd892777297b925f5d92bace4d79a8f1f278425",
+    "gas": 68635,
+    "revert": null
+  },
+  {
+    "case": "a_value_minus_1",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x724acf801ac7340415777ecc70155094de6834dc74e277778d7688bb0fad3170",
+    "gas": 43493,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_value_plus_1",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x4efdfe50ef218acddb0e94f4e8ff2f45b24509ddd4dcbbce54287178a1c1a80c",
+    "gas": 43493,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_wrong_blinding",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0xc9bdef665368e8ab995d06f696cc0f5527494a7594c99d40c0dccc26ed9f1c1a",
+    "gas": 43493,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_bill_minus_1",
+    "venue": "D2",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x354d8f63c5949f1a48e4307e8765268a7c87c3c8e1332b77a9b0432717cc9c39",
+    "gas": 43517,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_flat_R_for_tou",
+    "venue": "D2",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x7cb76a254b27ecf21f04310b128ecdbb98cb2dbb0e3f4b544a3b9725a988f8b4",
+    "gas": 43529,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "c_other_signer",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x360e946454af53a07c3ff6f7d7145e8527887752a4216211663a70b40a4f6293",
+    "gas": 35544,
+    "revert": "InvalidSigner"
+  },
+  {
+    "case": "c_replay_other_period",
+    "venue": "D2",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x47e10d0eeeae113914634dbd680831b29fcd2c1d03661ea0f5eb491460b4a2d7",
+    "gas": 35532,
+    "revert": "InvalidSigner"
+  },
+  {
+    "case": "b_household_lower_M",
+    "venue": "D2-badH",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0x97960b98a7f14f5485a66e63cd949e9d345895c58439f01e4aae0b20bd0bc903",
+    "gas": 68611,
+    "revert": null
+  },
+  {
+    "case": "b_utility_higher_B",
+    "venue": "D2-badH",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0x7c7a7f914a3f0c945a57ad94785b81a5d30ce2c3f57a7986caf2eaeee2491fd9",
+    "gas": 68647,
+    "revert": null
+  },
+  {
+    "case": "control_honest_flat",
+    "venue": "D1",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0xc8d55a707bdbde6f5bf309a63fa301b161ff53a1b2884df0d59654288af2cf06",
+    "gas": 540040,
+    "revert": null
+  },
+  {
+    "case": "control_honest_tou",
+    "venue": "D1",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0x716bd7283efc6fc1a6afaf052b191936a70027b32eedcafb826747be2d00e3fc",
+    "gas": 1217157,
+    "revert": null
+  },
+  {
+    "case": "a_value_minus_1",
+    "venue": "D1",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x565b2cf836185b030c9469c306b556d7f301d5cdd43a5b2d58f4ebe44fa4d9a1",
+    "gas": 514915,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_value_plus_1",
+    "venue": "D1",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0xed47f407ce3611219620695a93cb7aa9ceda0b452ba8eff9cff043005f9fb0aa",
+    "gas": 514915,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_wrong_blinding",
+    "venue": "D1",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x9bdbfdc39e71b300ec170f9ef0e6a9b12405d0ff483f1d10c24993a98256ec13",
+    "gas": 514915,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_bill_minus_1",
+    "venue": "D1",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0xe514998b1a2a68230fa7b9f17a5736173e8c8b716bee3cb26f7fbe64ef48d451",
+    "gas": 1192027,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "a_flat_R_for_tou",
+    "venue": "D1",
+    "tariff": "tou",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x19ed8a03bcc23d75b8701d771452f0e0130546cb5ad42656cddab0352fc886f9",
+    "gas": 1192039,
+    "revert": "InvalidOpening"
+  },
+  {
+    "case": "c_other_signer",
+    "venue": "D1",
+    "tariff": "flat",
+    "expected": "rejected",
+    "actual": "rejected",
+    "tx": "0x0d813e29f47ab90aae12bc4b3e397367110b91fdd50bf5e77da6b6385f478182",
+    "gas": 617510,
+    "revert": "InvalidSigner"
+  },
+  {
+    "case": "b_household_lower_M",
+    "venue": "D1-badH",
+    "tariff": "flat",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0xc7e8a28b8e3a2c330353b4e6e79036d5eacd5a2a0a60ffa991c593d21feda81c",
+    "gas": 540040,
+    "revert": null
+  },
+  {
+    "case": "b_utility_higher_B",
+    "venue": "D1-badH",
+    "tariff": "tou",
+    "expected": "accepted",
+    "actual": "accepted",
+    "tx": "0x1d89fe5a7f7042c2bf9c8251ea4103cd18bffb0fc6fb5265aa6db767faa6e14a",
+    "gas": 1217169,
+    "revert": null
+  }
+]

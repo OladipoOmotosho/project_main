@@ -1,0 +1,668 @@
+[
+  {
+    "n": 24,
+    "design": "D1",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xd16ad6b2bfbd6b23fd0888f7f99a0e82d9173e12efd85b0e0725234a31a889c3",
+        "gas_used": 1319074,
+        "calldata_bytes": 5636,
+        "block": 4,
+        "revert": null
+      }
+    ],
+    "slots": [
+      49
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D1",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x903f36f9a60ca2b639a3be7bdec37a299e4e35a81c72bdcac8bd9ba57f45528b",
+        "gas_used": 183419,
+        "calldata_bytes": 196,
+        "block": 5,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D1",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xbe7d0376c04c3498e1570d36a27377c7dc0aa85d4bd6bc4e4edb1bbf374ece32",
+        "gas_used": 354170,
+        "calldata_bytes": 196,
+        "block": 6,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x96232817e43c841e610fbd7c8cd5631805734db7803c7bf7837748b59ba0e990",
+        "gas_used": 100313,
+        "calldata_bytes": 388,
+        "block": 10,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x05f64b7d9d39f2080450a35ddeaa7c0d490bb70a9632826953d91e92e5bdab33",
+        "gas_used": 68611,
+        "calldata_bytes": 164,
+        "block": 11,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x34c7e2ecc0848f887c666ef0c323b3e2ca44971f643b6623f4e9dd1a684efa28",
+        "gas_used": 102726,
+        "calldata_bytes": 388,
+        "block": 12,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xa8c783690df02a3622d0cee92b62dd7e8dfa479a5b515f1485da3e79efd164a1",
+        "gas_used": 68647,
+        "calldata_bytes": 164,
+        "block": 13,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D3",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x1b7fab7421fc25bdf4e6bbac6c5004b177cd793974a74bb6e110d2c68e70d6e8",
+        "gas_used": 76004,
+        "calldata_bytes": 292,
+        "block": 17,
+        "revert": null
+      }
+    ],
+    "slots": [
+      2
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D3",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xbb5cc92b7509a6bfc53c855eefd4159253af94b84d91be3bb7c7e41acb9fdc86",
+        "gas_used": 157629,
+        "calldata_bytes": 1796,
+        "block": 18,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D3",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xca64364e6bc0c22783c1f7bc02838151686fd0732803286c59b7c3e83a0b59b4",
+        "gas_used": 328050,
+        "calldata_bytes": 1796,
+        "block": 19,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 24,
+    "design": "D0",
+    "tariff": "flat",
+    "times": [
+      0.10503704100119649,
+      0.10465662500064354,
+      0.10439354200207163,
+      0.10577399999601766,
+      0.10586262500146404
+    ],
+    "mean": 0.10514476660027867
+  },
+  {
+    "n": 24,
+    "design": "D0",
+    "tariff": "tou",
+    "times": [
+      0.11315791700326372,
+      0.11354941700119525,
+      0.1138854589953553,
+      0.1132185410024249,
+      0.11407812499965075
+    ],
+    "mean": 0.11357789180037799
+  },
+  {
+    "n": 96,
+    "design": "D1",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x12fc97d3723b798cd9a858d3e4915e3914f0e2639585e25a5499c43cd8ee4b74",
+        "gas_used": 5133689,
+        "calldata_bytes": 21764,
+        "block": 23,
+        "revert": null
+      }
+    ],
+    "slots": [
+      193
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D1",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xac5c688469689520e94097ee0715e9f4334fd3f4fa42708bcc2d99142a8fd9d8",
+        "gas_used": 540040,
+        "calldata_bytes": 196,
+        "block": 24,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D1",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x625467090780f49221c26d7a09def945f4b670f1dc0211ae6b25a8d45043403c",
+        "gas_used": 1217169,
+        "calldata_bytes": 196,
+        "block": 25,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x1b0feb77f05d429b8c075570aaa21c231dc949df914cc12746733876bc6dd93a",
+        "gas_used": 100313,
+        "calldata_bytes": 388,
+        "block": 29,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x1ca2337ba5833f43ebe0f440816b2e098e11968387e808d808d778c34fcfddc1",
+        "gas_used": 68611,
+        "calldata_bytes": 164,
+        "block": 30,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x5ebbcac4ff0c7243db1bda6f9f6d5af8a129d6eec0d7fb9e9e2cd2aaa668f9de",
+        "gas_used": 102726,
+        "calldata_bytes": 388,
+        "block": 31,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x246d85ad9326fc1600e60a849e5472470a7aff41afc803de50e0e5deae6dc0a2",
+        "gas_used": 68647,
+        "calldata_bytes": 164,
+        "block": 32,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D3",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xc14bd0bcef2b432ec626c958a04887e3383f8be61fd579c334175185be8de8e4",
+        "gas_used": 76004,
+        "calldata_bytes": 292,
+        "block": 36,
+        "revert": null
+      }
+    ],
+    "slots": [
+      2
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D3",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x2d91e15fdd33fd6adc1cc0f98875ca9f80bd914f057806a5ff6fb1c5682612ac",
+        "gas_used": 429578,
+        "calldata_bytes": 6404,
+        "block": 37,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D3",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x5765da61c751bbce6c40b0752f519d8a3b83a58279512278cfe8ca34ad7f891e",
+        "gas_used": 1106598,
+        "calldata_bytes": 6404,
+        "block": 38,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 96,
+    "design": "D0",
+    "tariff": "flat",
+    "times": [
+      0.3891960410037427,
+      0.38721308299864177,
+      0.38691704200027743,
+      0.38715262500045355,
+      0.3871690829982981
+    ],
+    "mean": 0.3875295748002827
+  },
+  {
+    "n": 96,
+    "design": "D0",
+    "tariff": "tou",
+    "times": [
+      0.4220134999995935,
+      0.4216264159986167,
+      0.421741625003051,
+      0.4206722090020776,
+      0.42334837499947753
+    ],
+    "mean": 0.4218804250005633
+  },
+  {
+    "n": 288,
+    "design": "D1",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xa2aa64fba2bc202b2702d6821502fd25759b2b8f2eac6e851d69c18e8d8e3b5e",
+        "gas_used": 5133629,
+        "calldata_bytes": 21764,
+        "block": 42,
+        "revert": null
+      },
+      {
+        "outcome": "success",
+        "tx_hash": "0xd9cc1abe1f43a84a8e7e7dae4a6e24a43fa77d6d1a8728842b2b5ed562bac799",
+        "gas_used": 5116549,
+        "calldata_bytes": 21764,
+        "block": 43,
+        "revert": null
+      },
+      {
+        "outcome": "success",
+        "tx_hash": "0x0616456b61da9d16296b07ef0456586f34187e441f07daf8c22700c36d7d76b7",
+        "gas_used": 5116513,
+        "calldata_bytes": 21764,
+        "block": 44,
+        "revert": null
+      }
+    ],
+    "slots": [
+      193,
+      193,
+      193
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D1",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x8861e5b3326751ed5afd00384978d6ece6681a97645771aebc976420c159496a",
+        "gas_used": 1497364,
+        "calldata_bytes": 196,
+        "block": 45,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D1",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x5924e457cf77619154925522c404b8c625fa64efedcb166c03e3cc384960d2a4",
+        "gas_used": 3535228,
+        "calldata_bytes": 196,
+        "block": 46,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xf72f5c0b58ee8b53ed365352d7d879bcf547d2f4bce3222c9895f0711fea02a5",
+        "gas_used": 100325,
+        "calldata_bytes": 388,
+        "block": 50,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D2",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x90aaad7b7695b1d7302d2180a63d19e178df5d8e326df8b030073b207d640d01",
+        "gas_used": 68611,
+        "calldata_bytes": 164,
+        "block": 51,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x7cc1e5f82bbec3165d7a80bf02c33306ba9995ccd725fa9c2c9ae68daeb94df8",
+        "gas_used": 102738,
+        "calldata_bytes": 388,
+        "block": 52,
+        "revert": null
+      }
+    ],
+    "slots": [
+      3
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D2",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x129b350aec42f31e9c09d5e88b78a8fb9dd872de3382f5e2183811f4b81bda8e",
+        "gas_used": 68647,
+        "calldata_bytes": 164,
+        "block": 53,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D3",
+    "tariff": "-",
+    "stage": "submit",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xd7ecd894489966027d3f3a9eaf6b74f1b80a33c23de51caa8020e25776b6f200",
+        "gas_used": 76016,
+        "calldata_bytes": 292,
+        "block": 57,
+        "revert": null
+      }
+    ],
+    "slots": [
+      2
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D3",
+    "tariff": "flat",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0xaf0ea677d2db4a6e820262296606418b8201e4591aa63891777393047cfd5965",
+        "gas_used": 1183019,
+        "calldata_bytes": 18692,
+        "block": 58,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D3",
+    "tariff": "tou",
+    "stage": "verify",
+    "txs": [
+      {
+        "outcome": "success",
+        "tx_hash": "0x0ccde30e178725a66773a6c8353742d6240a8613d55823164db5d50dc52eaf4e",
+        "gas_used": 3230274,
+        "calldata_bytes": 18692,
+        "block": 59,
+        "revert": null
+      }
+    ],
+    "slots": [
+      1
+    ]
+  },
+  {
+    "n": 288,
+    "design": "D0",
+    "tariff": "flat",
+    "times": [
+      1.1531869159953203,
+      1.150021250003192,
+      1.1525655000004917,
+      1.1498582499989425,
+      1.1509597499971278
+    ],
+    "mean": 1.1513183331990149
+  },
+  {
+    "n": 288,
+    "design": "D0",
+    "tariff": "tou",
+    "times": [
+      1.2577704999930575,
+      1.269604042005085,
+      1.2646284580041538,
+      1.2771563339993008,
+      1.266490292000526
+    ],
+    "mean": 1.2671299252004247
+  }
+]
