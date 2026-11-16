@@ -1,0 +1,31 @@
+# Project metadata and tool configuration for the pbill package.
+# The package is not installed; pytest finds it through `pythonpath` below,
+# and experiments run as `python -m pbill.experiments.<name>` from code/python.
+# Dependencies are pinned in requirements.in / requirements.lock, not here.
+
+[project]
+name = "pbill"
+version = "0.1.0"
+description = "Privacy-preserving smart meter billing with Pedersen commitments on BN254 (INSE 6615)"
+requires-python = "==3.15.*"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--strict-markers", "--strict-config", "-ra"]
+xfail_strict = true
+markers = [
+    "chain: needs an owned Anvil process (integration job)",
+    "slow: long-running; still required in the full gate",
+    "data: needs the untracked AMPds2 source in data/raw (make test-data)",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["pbill"]
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true
+# Thresholds (85% lines overall, 90% branches per critical module) are
+# enforced from Task 9.6; until then coverage is measured and reported.

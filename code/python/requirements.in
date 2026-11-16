@@ -1,0 +1,18 @@
+# Direct dependencies for the pbill package, tests and tooling.
+# Pinned exactly; the full hashed set is in requirements.lock (pip-compile).
+# Update policy: change a pin here, re-run `make lock`, run `make check`, record in docs/TOOLCHAIN.md.
+
+# Crypto and chain
+py_ecc==8.0.0
+eth-account==0.14.0
+eth-abi==6.0.0
+web3==8.0.0
+
+# Tests and coverage
+pytest==9.2.0
+hypothesis==6.170.15
+coverage==7.17.2
+
+# Lint, format and locking
+ruff==0.17.4
+pip-tools==7.6.2

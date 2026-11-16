@@ -1,0 +1,14 @@
+# Ruff lint and format settings (Task 1.5). High-value rules first.
+line-length = 120
+target-version = "py314"
+extend-exclude = ["spike.py"]  # historical spike evidence (Task 0.1), kept as run
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "S", "RUF"]
+ignore = [
+    "S101",  # assert is the pytest idiom; production code raises explicit errors
+    "S311",  # random.Random is used only for seeded synthetic readings, never for blinding
+]
+
+[lint.per-file-ignores]
+"tests/**" = ["S603", "S607"]
