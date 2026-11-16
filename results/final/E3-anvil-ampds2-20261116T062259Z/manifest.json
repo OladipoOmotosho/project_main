@@ -1,0 +1,35 @@
+{
+  "run_id": "E3-anvil-ampds2-20261116T062259Z",
+  "experiment": "E3-anvil",
+  "data": "ampds2",
+  "started_utc": "2026-11-16T06:22:59.539596+00:00",
+  "finished_utc": "2026-11-16T06:23:26.057611+00:00",
+  "command": "python -m pbill.experiments.e3",
+  "code_revision": "no-commit-dirty",
+  "environment": {
+    "python": "3.15.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "py_ecc": "8.0.0",
+      "eth-account": "0.14.0",
+      "eth-abi": "6.0.0",
+      "web3": "8.0.0"
+    },
+    "forge": "forge Version: 1.9.0",
+    "anvil": "anvil Version: 1.9.0"
+  },
+  "data_source": "ampds2",
+  "file": "data/raw/Electricity_WHE.csv",
+  "sha256": "b33fb7f1e3acf21d8dfe8876102965ec8872a5ce9142a8a400ed29f012a19964",
+  "window_start_unix": 1333263600,
+  "network": "anvil",
+  "hardfork": "Osaka",
+  "chain_id": 31337,
+  "meter": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "sizes": [
+    24,
+    96,
+    288
+  ]
+}

@@ -1,1 +1,306 @@
 Run ID,Date,Experiment,N,Tariff,Design,Metric,Value,Unit,Command,Commit or file
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,commit_time_median,0.234695,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,commit_time_p95,0.235318,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,aggregate_time_median,0.000678,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,aggregate_time_p95,0.000705,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,verify_time_median,0.009859,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,verify_time_p95,0.010146,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,flat,D0,disclosed_M,51771,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,commit_time_median,0.233290,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,commit_time_p95,0.235145,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,aggregate_time_median,0.008976,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,aggregate_time_p95,0.009124,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,verify_time_median,0.010238,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,verify_time_p95,0.010732,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,24,tou,D0,disclosed_B,52007100,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,commit_time_median,0.930624,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,commit_time_p95,0.941491,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,aggregate_time_median,0.002675,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,aggregate_time_p95,0.002727,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,verify_time_median,0.010132,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,verify_time_p95,0.010225,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,flat,D0,disclosed_M,42621,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,commit_time_median,0.934759,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,commit_time_p95,0.942575,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,aggregate_time_median,0.035983,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,aggregate_time_p95,0.036282,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,verify_time_median,0.010321,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,verify_time_p95,0.010375,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,96,tou,D0,disclosed_B,38500300,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,commit_time_median,2.831349,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,commit_time_p95,2.837920,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,aggregate_time_median,0.008317,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,aggregate_time_p95,0.008841,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,verify_time_median,0.010287,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,verify_time_p95,0.010467,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,flat,D0,disclosed_M,41679,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,commit_time_median,2.833109,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,commit_time_p95,2.835078,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,aggregate_time_median,0.109678,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,aggregate_time_p95,0.110321,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,verify_time_median,0.010506,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,verify_time_p95,0.011114,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-synthetic-20261116T062118Z,2026-11-16,E1,288,tou,D0,disclosed_B,39347500,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-synthetic-20261116T062118Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,commit_time_median,0.247184,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,commit_time_p95,0.247363,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,aggregate_time_median,0.000713,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,aggregate_time_p95,0.001049,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,verify_time_median,0.010577,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,verify_time_p95,0.011157,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,flat,D0,disclosed_M,38353,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,commit_time_median,0.239659,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,commit_time_p95,0.242396,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,aggregate_time_median,0.009281,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,aggregate_time_p95,0.009344,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,verify_time_median,0.010600,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,verify_time_p95,0.010930,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,24,tou,D0,disclosed_B,38319100,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,commit_time_median,0.956689,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,commit_time_p95,0.966333,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,aggregate_time_median,0.002775,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,aggregate_time_p95,0.004460,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,verify_time_median,0.010300,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,verify_time_p95,0.011190,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,flat,D0,disclosed_M,38353,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,commit_time_median,0.957173,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,commit_time_p95,0.959838,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,aggregate_time_median,0.036746,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,aggregate_time_p95,0.037205,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,verify_time_median,0.010690,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,verify_time_p95,0.011214,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,96,tou,D0,disclosed_B,38320500,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,commit_time_median,2.844736,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,commit_time_p95,2.860658,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,aggregate_time_median,0.008341,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,aggregate_time_p95,0.008403,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,verify_time_median,0.010337,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,verify_time_p95,0.010678,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,flat,D0,disclosed_M,38362,Wh,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,verify_outcome,pass,outcome,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,verify_passes,5/5,reps,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,commit_time_median,2.845086,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,commit_time_p95,2.868206,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,aggregate_time_median,0.110445,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,aggregate_time_p95,0.111157,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,verify_time_median,0.010749,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,verify_time_p95,0.010822,s,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E1-ampds2-20261116T062159Z,2026-11-16,E1,288,tou,D0,disclosed_B,38328200,1e-5 cent,python -m pbill.experiments.e1 --data both --reps 5,no-commit-dirty; results/E1-ampds2-20261116T062159Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,control_honest_flat,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D0,control_honest_tou,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,a_value_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,a_value_plus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,a_wrong_blinding,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D0,a_bill_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D0,a_flat_R_for_tou,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,b_household_lower_M,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D0,b_utility_higher_B,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,c_other_signer,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D0,c_replay_other_period,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,control_honest_flat,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D2,control_honest_tou,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,a_value_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,a_value_plus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,a_wrong_blinding,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D2,a_bill_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D2,a_flat_R_for_tou,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,c_other_signer,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2,c_replay_other_period,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D2-badH,b_household_lower_M,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D2-badH,b_utility_higher_B,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1,control_honest_flat,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D1,control_honest_tou,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1,a_value_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1,a_value_plus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1,a_wrong_blinding,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D1,a_bill_minus_1,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D1,a_flat_R_for_tou,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1,c_other_signer,rejected,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,flat,D1-badH,b_household_lower_M,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E2-synthetic-20261116T062244Z,2026-11-16,E2,96,tou,D1-badH,b_utility_higher_B,accepted,outcome,python -m pbill.experiments.e2,no-commit-dirty; results/E2-synthetic-20261116T062244Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,deploy_gas,1461867,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,register_meter_gas,46285,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,publish_tariff_gas,125674,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,submit_gas,1319074,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,submit_calldata,5636,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D1,submit_storage_slots,49,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D1,verify_gas,183419,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D1,verify_gas,354170,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D2,deploy_gas,1286018,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D2,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D2,publish_tariff_gas,125576,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,submit_gas,100313,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,verify_gas,68611,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,submit_gas,102726,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,verify_gas,68647,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,deploy_gas,1537228,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,publish_tariff_gas,125576,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,submit_gas,76004,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,submit_calldata,292,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D3,submit_storage_slots,2,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D3,verify_gas,157629,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D3,verify_calldata,1796,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D3,verify_gas,328050,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D3,verify_calldata,1796,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D0,verify_time_median,0.105037,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,flat,D0,verify_time_p95,0.105863,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D0,verify_time_median,0.113549,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,tou,D0,verify_time_p95,0.114078,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D0,stored_commitment_bytes,1536,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,24,-,D0,stored_signature_bytes,1560,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,deploy_gas,1461867,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,register_meter_gas,46285,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,publish_tariff_gas,363580,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,submit_gas,5133689,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,submit_calldata,21764,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D1,submit_storage_slots,193,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D1,verify_gas,540040,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D1,verify_gas,1217169,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D2,deploy_gas,1286018,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D2,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D2,publish_tariff_gas,363482,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,submit_gas,100313,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,verify_gas,68611,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,submit_gas,102726,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,verify_gas,68647,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,deploy_gas,1537228,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,publish_tariff_gas,363482,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,submit_gas,76004,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,submit_calldata,292,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D3,submit_storage_slots,2,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D3,verify_gas,429578,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D3,verify_calldata,6404,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D3,verify_gas,1106598,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D3,verify_calldata,6404,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D0,verify_time_median,0.387169,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,flat,D0,verify_time_p95,0.389196,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D0,verify_time_median,0.421742,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,tou,D0,verify_time_p95,0.423348,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D0,stored_commitment_bytes,6144,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,96,-,D0,stored_signature_bytes,6240,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,deploy_gas,1461867,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,register_meter_gas,46285,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,publish_tariff_gas,998008,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,submit_gas,15366691,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,submit_txs,3,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,submit_calldata,65292,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D1,submit_storage_slots,579,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D1,verify_gas,1497364,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D1,verify_gas,3535228,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D1,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D1,verify_calldata,196,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D1,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D2,deploy_gas,1286018,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D2,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D2,publish_tariff_gas,997910,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,submit_gas,100325,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,verify_gas,68611,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,submit_gas,102738,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,submit_calldata,388,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,submit_storage_slots,3,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,verify_gas,68647,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,verify_calldata,164,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D2,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,deploy_gas,1537228,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,register_meter_gas,46219,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,publish_tariff_gas,997910,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,submit_gas,76016,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,submit_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,submit_calldata,292,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D3,submit_storage_slots,2,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D3,verify_gas,1183019,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D3,verify_calldata,18692,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D3,verify_gas,3230274,gas,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D3,verify_txs,1,transactions,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D3,verify_calldata,18692,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D3,verify_storage_slots,1,slots,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D0,verify_time_median,1.150960,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,flat,D0,verify_time_p95,1.153187,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D0,verify_time_median,1.266490,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,tou,D0,verify_time_p95,1.277156,s,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D0,stored_commitment_bytes,18432,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json
+E3-anvil-ampds2-20261116T062259Z,2026-11-16,E3-anvil,288,-,D0,stored_signature_bytes,18720,bytes,python -m pbill.experiments.e3,no-commit-dirty; results/E3-anvil-ampds2-20261116T062259Z/raw.json

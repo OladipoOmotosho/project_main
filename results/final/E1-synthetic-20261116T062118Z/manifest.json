@@ -1,0 +1,30 @@
+{
+  "run_id": "E1-synthetic-20261116T062118Z",
+  "experiment": "E1",
+  "data": "synthetic",
+  "started_utc": "2026-11-16T06:21:18.649147+00:00",
+  "finished_utc": "2026-11-16T06:21:59.721950+00:00",
+  "command": "python -m pbill.experiments.e1 --data both --reps 5",
+  "code_revision": "no-commit-dirty",
+  "environment": {
+    "python": "3.15.0",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "py_ecc": "8.0.0",
+      "eth-account": "0.14.0",
+      "eth-abi": "6.0.0",
+      "web3": "8.0.0"
+    },
+    "forge": "forge Version: 1.9.0",
+    "anvil": "anvil Version: 1.9.0"
+  },
+  "data_source": "synthetic",
+  "seed": 6615,
+  "reps": 5,
+  "sizes": [
+    24,
+    96,
+    288
+  ]
+}
