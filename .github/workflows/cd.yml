@@ -1,0 +1,90 @@
+# Continuous delivery (design §11). Two parts:
+#  1. On every push to main: build contracts and publish the ABIs/bytecode plus
+#     the frozen results bundle as a versioned workflow artifact.
+#  2. Manual only: E3 on Sepolia (Task 7.4). Never runs automatically. It uses
+#     the `sepolia` environment (add required reviewers there) and its secrets
+#     SEPOLIA_RPC_URL and SEPOLIA_PRIVATE_KEY (a throwaway, faucet-funded key).
+#     CI has no AMPds2 file, so this run uses synthetic readings; gas is
+#     essentially data-independent (only calldata zero-byte counts differ).
+name: CD
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      sepolia:
+        description: "Run E3 on Sepolia (spends testnet ETH)"
+        type: boolean
+        default: false
+      n:
+        description: "Readings per period"
+        default: "96"
+
+permissions:
+  contents: read
+
+env:
+  FOUNDRY_VERSION: v1.9.0
+
+jobs:
+  package:
+    name: package contracts and frozen results
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          allow-prereleases: true
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: ${{ env.FOUNDRY_VERSION }}
+      - run: make install PYTHON=python
+      - run: make build
+      - name: Collect ABIs and bytecode
+        run: |
+          mkdir -p dist/contracts
+          for c in BN254 BillingBase D1AllCommitments D2SignedAggregate D3MerkleRoot; do
+            f="code/contracts/out/$c.sol/$c.json"
+            if [ -f "$f" ]; then cp "$f" dist/contracts/; fi
+          done
+          cp -R results/final dist/results-final
+          git rev-parse HEAD > dist/COMMIT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ github.sha }}
+          path: dist/
+
+  sepolia-e3:
+    name: E3 on Sepolia (manual)
+    if: github.event_name == 'workflow_dispatch' && inputs.sepolia
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: sepolia
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          allow-prereleases: true
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: ${{ env.FOUNDRY_VERSION }}
+      - run: make install PYTHON=python
+      - run: make build
+      - name: Run E3 on Sepolia
+        env:
+          SEPOLIA_RPC_URL: ${{ secrets.SEPOLIA_RPC_URL }}
+          SEPOLIA_PRIVATE_KEY: ${{ secrets.SEPOLIA_PRIVATE_KEY }}
+        run: |
+          cd code/python
+          .venv/bin/python -m pbill.experiments.e3 --network sepolia --data synthetic --n "${{ inputs.n }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sepolia-e3-${{ github.run_id }}
+          path: |
+            results/
+            results_log.csv
