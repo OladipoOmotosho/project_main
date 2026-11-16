@@ -1,0 +1,109 @@
+# ============================================
+# Secrets (never commit)
+# ============================================
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+secrets/
+keystore/
+
+# ============================================
+# Python
+# ============================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# ============================================
+# Foundry (code/contracts)
+# lib/ is installed at pinned commits by scripts/install_contract_libs.sh,
+# not tracked as submodules. test/vectors/ IS tracked.
+# ============================================
+code/contracts/out/
+code/contracts/cache/
+code/contracts/broadcast/
+code/contracts/lib/
+
+# ============================================
+# Data, deployments and results
+# ============================================
+# AMPds2 is downloaded, never tracked; only the instructions are
+data/*
+!data/README.md
+# Deployment records stay local; curated copies go in results/final/
+deployments/
+# Raw experiment runs stay local; results_log.csv (root) and results/final/ are tracked
+results/*
+!results/final/
+.test-results/
+
+# ============================================
+# Papers: copyrighted, never tracked (the reading notes and ledger are)
+# ============================================
+papers/**/*.pdf
+docs/**/*.pdf
+docs/**/*.csv
+
+# ============================================
+# Report build artefacts and Office lock files
+# ============================================
+~$*
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# ============================================
+# Node (only if JS tooling is added later)
+# ============================================
+node_modules/
+
+# ============================================
+# Temporary files
+# ============================================
+logs/
+tmp/
+*.tmp
+*.bak
+
+# ============================================
+# Editors and OS
+# ============================================
+.vscode/
+.idea/
+.vs/
+*.swp
+*~
+.DS_Store
+._*
+Thumbs.db
+.claude/settings.local.json
+
+# ============================================
+# Local-only material
+# ============================================
+# Agent guidance, project specs, the human kit and backups of inherited kits
+/.agent/
+/spec/
+/AGENTS.md
+/CLAUDE.md
+/setup/
+/backup/
+/backups/
+# Personal tutoring lessons and the course guidelines copy
+/tutor/
+/guidelines.md
