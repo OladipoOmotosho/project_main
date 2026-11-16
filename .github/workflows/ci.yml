@@ -1,0 +1,118 @@
+# Continuous integration (design §11, R10.5).
+# Three jobs plus an always-run gate. Make `required-checks` a required status
+# check in branch protection for main. No job uses secrets, .env, a personal
+# node or the AMPds2 file (the `data` tests run locally via `make test-data`).
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  FOUNDRY_VERSION: v1.9.0
+  HYPOTHESIS_PROFILE: ci
+
+jobs:
+  python:
+    name: python (lint, unit, properties)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          allow-prereleases: true
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: ${{ env.FOUNDRY_VERSION }}
+      - name: Install pinned environment
+        run: make install PYTHON=python
+      - name: Lint (ruff + forge fmt)
+        run: make lint
+      - name: Unit and property tests
+        run: make test-unit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: python-reports
+          path: .test-results/
+          if-no-files-found: ignore
+
+  contracts:
+    name: contracts (build, tests, fuzz, invariants, vectors)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          allow-prereleases: true
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: ${{ env.FOUNDRY_VERSION }}
+      - name: Install pinned environment
+        run: make install PYTHON=python
+      - name: Build
+        run: make build
+      - name: Cross-language vectors unchanged
+        run: make vectors
+      - name: Foundry tests
+        run: make test-contracts
+      - name: Gas report
+        run: cd code/contracts && forge test --gas-report --no-match-path "test/Invariant.t.sol" > ../../.test-results/gas-report.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contract-reports
+          path: .test-results/
+          if-no-files-found: ignore
+
+  integration:
+    name: integration (owned anvil, end-to-end, coverage)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          allow-prereleases: true
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: ${{ env.FOUNDRY_VERSION }}
+      - name: Install pinned environment
+        run: make install PYTHON=python
+      - name: Chain integration and end-to-end
+        run: make test-integration
+      - name: Coverage with thresholds
+        run: make coverage
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integration-reports
+          path: .test-results/
+          if-no-files-found: ignore
+
+  required-checks:
+    name: required-checks
+    if: always()
+    needs: [python, contracts, integration]
+    runs-on: ubuntu-latest
+    steps:
+      - name: All required jobs succeeded
+        run: |
+          echo "python=${{ needs.python.result }} contracts=${{ needs.contracts.result }} integration=${{ needs.integration.result }}"
+          test "${{ needs.python.result }}" = success
+          test "${{ needs.contracts.result }}" = success
+          test "${{ needs.integration.result }}" = success

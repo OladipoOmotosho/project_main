@@ -7,6 +7,7 @@ VENV    := $(PYDIR)/.venv
 PY      := $(abspath $(VENV))/bin/python
 REPORTS := .test-results
 HYP     ?= ci
+PYTHON  ?= python3
 
 .PHONY: help install lock lint fmt build vectors test-unit test-data test-contracts test-integration \
         coverage check e1 e2 e3 e3-sepolia figures
@@ -22,14 +23,14 @@ help:
 	@echo "test-data        AMPds2 real-data checks (needs data/raw/Electricity_WHE.csv)"
 	@echo "test-contracts   Foundry tests"
 	@echo "test-integration chain-marked Python tests on an owned Anvil"
-	@echo "coverage         Python coverage report"
+	@echo "coverage         Python coverage (needs anvil) + thresholds: 85% lines, 90% branches on crypto modules"
 	@echo "check            lint + build + vectors + all tests + report checks"
 	@echo "e1 e2 e3         run an experiment and append to results_log.csv"
 	@echo "e3-sepolia       manual: E3 on Sepolia (needs .env)"
 	@echo "figures          build figures from results_log.csv"
 
 install:
-	test -x $(PY) || /opt/homebrew/bin/python3 -m venv $(VENV)
+	test -x $(PY) || $(PYTHON) -m venv $(VENV)
 	$(PY) -m pip install -q --require-hashes -r $(PYDIR)/requirements.lock
 	$(PY) -m pip check
 	sh scripts/install_contract_libs.sh
@@ -40,10 +41,12 @@ lock:
 
 lint:
 	cd $(PYDIR) && $(PY) -m ruff check . && $(PY) -m ruff format --check .
+	$(PY) -m ruff check --config $(PYDIR)/ruff.toml scripts && $(PY) -m ruff format --check --config $(PYDIR)/ruff.toml scripts
 	cd $(SOLDIR) && forge fmt --check
 
 fmt:
 	cd $(PYDIR) && $(PY) -m ruff format . && $(PY) -m ruff check --fix .
+	$(PY) -m ruff format --config $(PYDIR)/ruff.toml scripts
 	cd $(SOLDIR) && forge fmt
 
 build:
@@ -73,8 +76,10 @@ test-integration: $(REPORTS)
 	cd $(PYDIR) && $(PY) -m pytest -m chain --junitxml=../../$(REPORTS)/integration.xml
 	$(PY) scripts/check_reports.py junit $(REPORTS)/integration.xml
 
-coverage:
-	cd $(PYDIR) && HYPOTHESIS_PROFILE=dev $(PY) -m coverage run -m pytest -q && $(PY) -m coverage report
+coverage: $(REPORTS)
+	cd $(PYDIR) && HYPOTHESIS_PROFILE=dev $(PY) -m coverage run -m pytest -q -m "not data"
+	cd $(PYDIR) && $(PY) -m coverage report && $(PY) -m coverage json -q -o ../../$(REPORTS)/coverage.json
+	$(PY) scripts/check_coverage.py $(REPORTS)/coverage.json
 
 check: lint build vectors test-unit test-data test-contracts test-integration coverage
 
