@@ -1,0 +1,31 @@
+# Foundry project for the INSE 6615 billing verifiers.
+# Pins are recorded in docs/TOOLCHAIN.md. Do not change solc, EVM version or
+# optimizer settings after the 16 Nov results freeze: gas numbers depend on them.
+
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+remappings = [
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+    "forge-std/=lib/forge-std/src/",
+]
+# Cross-language vectors written by `make vectors` (design §11, layer 4)
+fs_permissions = [{ access = "read", path = "./test/vectors" }, { access = "read", path = "./out" }]
+
+[fuzz]
+runs = 256
+
+[invariant]
+runs = 128
+depth = 32
+fail_on_revert = false
+
+[fmt]
+line_length = 120
