@@ -16,3 +16,6 @@ coverage==7.17.2
 # Lint, format and locking
 ruff==0.17.4
 pip-tools==7.6.2
+
+# Figures (Task 9.2, make figures)
+matplotlib==3.11.2

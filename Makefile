@@ -99,4 +99,4 @@ e3-sepolia:
 	cd $(PYDIR) && $(PY) -m pbill.experiments.e3 --network sepolia --n 96
 
 figures:
-	@echo "figures: not implemented yet (Task 9.2)" && exit 1
+	cd $(PYDIR) && $(PY) -m pbill.figures --out ../../figures
