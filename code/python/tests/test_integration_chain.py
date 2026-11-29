@@ -124,3 +124,45 @@ def test_owned_anvil_is_stopped_when_the_body_raises() -> None:
     assert url is not None
     with pytest.raises(ConnectionError):
         Chain(url)
+
+
+def test_reads_after_a_receipt_see_its_state_on_a_lagging_node(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Regression (Sepolia, 2026-11-29): a load-balanced RPC answered the read after a mined
+    registerMeter from a node one block behind, so the next simulation reverted UnknownMeter.
+    Emulate that node: 'latest' reads are served from the previous block."""
+    with owned_anvil() as node:
+        chain = Chain(node.url)
+        utility, meter = node.accounts[0], node.accounts[1]
+        contract, _ = chain.deploy("D2SignedAggregate", (utility.address, H.x, H.y), utility)
+        real_call, real_estimate = chain.w3.eth.call, chain.w3.eth.estimate_gas
+
+        def lagging(block_identifier: object) -> object:
+            if block_identifier in (None, "latest", "pending"):
+                return chain.w3.eth.block_number - 1
+            return block_identifier
+
+        def call(tx, block_identifier=None, *args, **kwargs):  # type: ignore[no-untyped-def]
+            return real_call(tx, lagging(block_identifier), *args, **kwargs)
+
+        def estimate(tx, block_identifier=None, *args, **kwargs):  # type: ignore[no-untyped-def]
+            return real_estimate(tx, lagging(block_identifier), *args, **kwargs)
+
+        monkeypatch.setattr(chain.w3.eth, "call", call)
+        monkeypatch.setattr(chain.w3.eth, "estimate_gas", estimate)
+        mid = b"\x07" * 32
+        assert chain.transact(contract.functions.registerMeter(mid, meter.address), utility).outcome == "success"
+        # registerMeter again must now be simulated against the post-registration state: MeterExists.
+        result = chain.transact(contract.functions.registerMeter(mid, meter.address), utility, expect_revert=True)
+        assert result.revert == "MeterExists"
+
+
+def test_nonce_does_not_go_backwards_on_a_stale_node(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Regression (Sepolia, 2026-11-29): a stale node can report an old pending nonce."""
+    with owned_anvil() as node:
+        chain = Chain(node.url)
+        utility = node.accounts[0]
+        contract, _ = chain.deploy("D2SignedAggregate", (utility.address, H.x, H.y), utility)
+        monkeypatch.setattr(chain.w3.eth, "get_transaction_count", lambda *_a, **_k: 0)
+        first = chain.transact(contract.functions.registerMeter(b"\x08" * 32, node.accounts[1].address), utility)
+        second = chain.transact(contract.functions.registerMeter(b"\x09" * 32, node.accounts[2].address), utility)
+        assert first.outcome == second.outcome == "success"
