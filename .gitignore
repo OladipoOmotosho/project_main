@@ -55,6 +55,8 @@ results/*
 # Papers: copyrighted, never tracked (the reading notes and ledger are)
 # ============================================
 papers/**/*.pdf
+papers/**/*.html
+papers/Notes/text/
 docs/**/*.pdf
 docs/**/*.csv
 
@@ -107,3 +109,9 @@ Thumbs.db
 # Personal tutoring lessons and the course guidelines copy
 /tutor/
 /guidelines.md
+# Report drafts, final report, figures, papers and the raw Sepolia run
+/done/
+/drafts/
+/figures/
+/papers/
+/results/final/E3-sepolia-ampds2-20261129T201345Z/
